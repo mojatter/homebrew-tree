@@ -5,20 +5,20 @@
 class Tq < Formula
   desc "tq is a portable command-line JSON/YAML processor."
   homepage "https://github.com/mojatter/tree#tq"
-  version "0.22.0"
+  version "0.23.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mojatter/tree/releases/download/v0.22.0/tree_0.22.0_darwin_amd64.tar.gz"
-      sha256 "27df420012010a5d1f80c7bfec8ad7915be20ff3acb5243bd50963dd6b06333a"
+      url "https://github.com/mojatter/tree/releases/download/v0.23.0/tree_0.23.0_darwin_amd64.tar.gz"
+      sha256 "6c58d3e073ae5559714a7be05e97c20c84743f9329b2e8f00a1de1e8f4572318"
 
       define_method(:install) do
         bin.install "tq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mojatter/tree/releases/download/v0.22.0/tree_0.22.0_darwin_arm64.tar.gz"
-      sha256 "6eb4a5eae27424afc3ecc226b286142a9b048984959e31371bc58720c2210839"
+      url "https://github.com/mojatter/tree/releases/download/v0.23.0/tree_0.23.0_darwin_arm64.tar.gz"
+      sha256 "cf987353486bc5475069f2748a8d7fac1401498acb9cbbe1d0ead11988dc294b"
 
       define_method(:install) do
         bin.install "tq"
@@ -28,15 +28,15 @@ class Tq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mojatter/tree/releases/download/v0.22.0/tree_0.22.0_linux_amd64.tar.gz"
-      sha256 "97e5e05da5d5587181dfa4c4047b50c9159e1eddb1e2db69744e65ba1d88ac62"
+      url "https://github.com/mojatter/tree/releases/download/v0.23.0/tree_0.23.0_linux_amd64.tar.gz"
+      sha256 "bdbf7b748f6c3c7ab63351df3eca4a2a025e6081183f14b58b9083851c4ddd87"
       define_method(:install) do
         bin.install "tq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mojatter/tree/releases/download/v0.22.0/tree_0.22.0_linux_arm64.tar.gz"
-      sha256 "8c64700bb3facf80016df9ae2505ce94003eb66612247da63816197c0fa6df70"
+      url "https://github.com/mojatter/tree/releases/download/v0.23.0/tree_0.23.0_linux_arm64.tar.gz"
+      sha256 "252ccae1dd3f1da5255113a06c3eeabcf35e9b759c69aebca1584661142c7e87"
       define_method(:install) do
         bin.install "tq"
       end
